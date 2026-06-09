@@ -1,7 +1,7 @@
 # AI-Chatbot-Project
 A full-stack AI-powered chatbot application built with the MERN stack
 
-This project was developed as part of an internship assignment to build a full-stack AI chatbot capable of providing helpful and meaningful responses while maintaining conversation history.
+I was developed as part of an internship assignment to build a full-stack AI chatbot capable of providing helpful and meaningful responses while maintaining conversation history.
 
 The application allows users to interact with an AI model, save previous conversations, and search through past chats. Throughout the development process, I focused on creating a smooth user experience and ensuring that the chatbot delivers consistent, genuine, and valuable responses.
 
@@ -30,8 +30,6 @@ Backend
 cd backend
 npm install
 npm run dev
-
-Create a .env file inside the backend folder:
 
 PORT=5000
 MONGODB_URI=mongodb://localhost:27017/ai-chatbot
